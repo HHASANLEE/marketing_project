@@ -1,6 +1,6 @@
 # Lumira Cosmetics | Marketing Analytics & Budget Optimization
 
-**Marketing Performance Analysis · SQL · SQLite · Power BI · Data Cleaning · Attribution**
+**Marketing Performance Analysis · SQL · Power BI · Data Cleaning · Attribution**
 
 ## Layihə haqqında
 
