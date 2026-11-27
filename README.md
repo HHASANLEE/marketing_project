@@ -270,8 +270,6 @@ Lumira-Cosmetics-Marketing-Analytics/
 └── README.md
 ```
 
-*Qeyd: Bu struktur layihənin tövsiyə olunan təşkilati quruluşudur.*
-
 ## Nəticə
 
 Lumira Cosmetics Marketing Analytics layihəsi marketinq fəaliyyətinin sadəcə reklam platformalarının hesabatları əsasında deyil, CRM-də qeydə alınmış real sifariş və xalis gəlir əsasında qiymətləndirilməsinə yönəlib.
